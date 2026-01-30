@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WSC PRO | ARTUR ELITE HUB</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+    <div id="notification">Copiado com sucesso!</div>
+
+    <div class="app-wrapper">
+        <aside class="sidebar" id="sidebar">
+            <div class="side-header">
+                <i class="fas fa-shield-halved"></i>
+                <span>WSC PRO HUB</span>
+            </div>
+            <nav class="nav-list">
+                <div class="nav-item active" data-page="home"><i class="fas fa-home"></i> Home</div>
+                <div class="nav-item" data-page="database"><i class="fas fa-database"></i> Database (43)</div>
+                <div class="nav-item" data-page="converter"><i class="fas fa-image"></i> Face Tool</div>
+                <div class="nav-item" data-page="contact"><i class="fas fa-user-gear"></i> Suporte</div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-nav">
+                <div id="menuBtn"><i class="fas fa-bars"></i></div>
+                <div class="status">SISTEMA: <span>ONLINE</span></div>
+            </header>
+
+            <div class="content-area">
+                <section id="home" class="page active">
+                    <div class="hero-card">
+                        <h1>Bem-vindo, Artur!</h1>
+                        <p>O centro de comando definitivo para suas edições de WSC.</p>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-card"><h3>Lendas</h3><p>43</p></div>
+                        <div class="stat-card"><h3>Padrão</h3><p>120x120</p></div>
+                        <div class="stat-card"><h3>Formato</h3><p>WebP</p></div>
+                    </div>
+                </section>
+
+                <section id="database" class="page">
+                    <div class="search-container">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="dbSearch" placeholder="Pesquisar lenda ou ID...">
+                    </div>
+                    <div class="table-card">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>POS</th>
+                                    <th>NOME</th>
+                                    <th>GER</th>
+                                    <th>ID ÚNICO</th>
+                                    <th>AÇÃO</th>
+                                </tr>
+                            </thead>
+                            <tbody id="playerTableBody"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section id="converter" class="page">
+                    <div class="tool-box">
+                        <h2>Conversor Automático 120x120</h2>
+                        <div class="drop-area" id="dropArea">
+                            <i class="fas fa-cloud-arrow-up"></i>
+                            <p>Clique ou arraste a foto aqui</p>
+                        </div>
+                        <input type="file" id="fileInput" hidden accept="image/*">
+                        <canvas id="hiddenCanvas" width="120" height="120" style="display:none"></canvas>
+                    </div>
+                </section>
+
+                <section id="contact" class="page">
+                    <div class="contact-card">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <h2>CONTATO DIRETO</h2>
+                        <a href="mailto:arturdmm49@gmail.com" class="mail-btn">arturdmm49@gmail.com</a>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
